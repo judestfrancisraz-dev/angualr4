@@ -1,0 +1,34 @@
+<!--დავალება 1-->
+<h1>დავალება 1</h1>
+<button (click)="hide()">
+
+</button>
+<p *ngIf="hidetext">
+    TEXT
+</p>
+<!--! ტექსტი ქრება-->
+<h1>დავალება 2</h1>
+<li *ngFor="let studenti of students">
+    {{studenti}}
+</li>
+
+<h1>დავალება 3</h1>
+<app-child *ngFor="let person of info" [info]="person"></app-child>
+
+<h1>დავალება 4</h1>
+ <div *ngFor="let prod of products">
+        <h3>{{prod.product}}</h3>
+        <p>{{prod.price}}</p>
+</div>
+
+
+<button (click)="aszemeti()">
+    100 ლარზე მეტი
+</button>
+
+<div *ngIf="morethanhundred">
+     <div *ngFor="let prod of productstwo">
+        <h3>{{prod.product}}</h3>
+        <p>{{prod.price}}</p>
+</div>
+</div>
